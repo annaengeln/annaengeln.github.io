@@ -6,7 +6,7 @@
 (function () {
   const TRANSLATIONS = {
     de: {
-      metaTitle: "Anna Engeln | Content Creation | Social Media Management",
+      metaTitle: "Anna Engeln – Video Produktion, Reels & Social Media für Unternehmen | Essen",
       metaDesc:
         "Social-Media-Content & Videos für kleine und mittelständische Unternehmen – vom Konzept bis zum fertigen Reel. Mehr Sichtbarkeit, Vertrauen und Umsatz ohne eigene Kreativabteilung.",
       "nav.services": "Services",
@@ -86,6 +86,36 @@
       "about.fact3Lbl": "Full-Service",
       "about.sticker2": "MITTELSTAND • E-COMMERCE • B2B",
 
+      "process.eyebrow": "SO LÄUFT ES AB",
+      "process.heading": "In 3 Schritten zu deinem Content",
+      "process.s1Title": "Unverbindliches Erstgespräch",
+      "process.s1Body":
+        "In 20 Minuten schauen wir gemeinsam auf dein Unternehmen, deine Ziele und welche Inhalte wirklich zu dir passen – ehrlich und ohne Verkaufsdruck.",
+      "process.s2Title": "Konzept & Storyboard",
+      "process.s2Body":
+        "Du bekommst klare Ideen und visuelle Storyboards (bei Bedarf KI-gestützt), damit du schon vor dem Dreh genau weißt, wie das Ergebnis wirkt.",
+      "process.s3Title": "Produktion & Launch",
+      "process.s3Body":
+        "Ich setze Videos, Fotos oder Newsletter schlüsselfertig um – sofort einsatzbereit für Instagram, TikTok, deinen Webshop oder laufende Kampagnen.",
+
+      "faq.eyebrow": "FAQ",
+      "faq.heading": "Häufige Fragen",
+      "faq.q1": "Für welche Unternehmen arbeitest du?",
+      "faq.a1":
+        "Ich arbeite mit kleinen und mittelständischen Unternehmen aus ganz unterschiedlichen Branchen – von Handwerk, Herstellern und B2B-Dienstleistern bis zu E-Commerce- und Fashion-Marken. Zu meinen Projekten zählen unter anderem Duschking, Cosy Roots und STIHL Timbersports.",
+      "faq.q2": "Wie viel Zeit muss ich als Unternehmer:in selbst investieren?",
+      "faq.a2":
+        "So wenig wie möglich: Nach einem kurzen Briefing und deiner schnellen Freigabe am Storyboard übernehme ich Konzept, Organisation, Schnitt und Finalisierung – wie eine externe Kreativabteilung, die dir im Arbeitsalltag den Rücken freihält.",
+      "faq.q3": "Arbeitest du nur in Essen und NRW oder deutschlandweit?",
+      "faq.a3":
+        "Mein Studio ist in Essen im Ruhrgebiet. Vor-Ort-Produktionen setze ich vor allem in Essen, im Ruhrgebiet und in ganz NRW um – Konzeption, Videoschnitt, Content-Strategie und Newsletter-Marketing laufen problemlos remote für Unternehmen im gesamten DACH-Raum.",
+      "faq.q4": "Brauche ich bereits eigenes Foto- oder Videomaterial?",
+      "faq.a4":
+        "Nein. Wir können komplett bei Null starten – von der Idee über Storyboards bis zum Dreh – oder vorhandenes Material deines Unternehmens modern aufbereiten und mit KI-gestützten Visualisierungen gezielt erweitern.",
+      "faq.q5": "Wie starten wir am besten zusammen?",
+      "faq.a5":
+        "Schreib mir einfach kurz über das Kontaktformular unten oder per E-Mail. Ich melde mich innerhalb von 24 Stunden bei dir, und wir vereinbaren ein kostenloses, unverbindliches 20-Minuten-Erstgespräch.",
+
       "contact.eyebrow": "PROJEKT STARTEN",
       "contact.heading": "Lass uns dein Unternehmen sichtbar machen",
       "contact.subheading":
@@ -110,7 +140,7 @@
     },
 
     en: {
-      metaTitle: "Anna Engeln | Content Creation | Social Media Management",
+      metaTitle: "Anna Engeln – Video Production, Reels & Social Media for Businesses | Essen",
       metaDesc:
         "Social media content and videos for growing businesses – from concept to finished reel. More visibility, trust, and revenue without an in-house creative team.",
       "nav.services": "Services",
@@ -189,6 +219,36 @@
       "about.fact3Val": "Idea → Launch",
       "about.fact3Lbl": "Full-Service",
       "about.sticker2": "SME • E-COMMERCE • B2B",
+
+      "process.eyebrow": "HOW IT WORKS",
+      "process.heading": "Your content in 3 simple steps",
+      "process.s1Title": "Free discovery call",
+      "process.s1Body":
+        "In 20 minutes we look at your business, your goals, and which content formats genuinely fit your brand – honest and without any sales pressure.",
+      "process.s2Title": "Concept & storyboard",
+      "process.s2Body":
+        "You receive clear ideas and visual storyboards (AI-assisted when helpful) so you know exactly how the final video will feel before shooting starts.",
+      "process.s3Title": "Production & launch",
+      "process.s3Body":
+        "I deliver finished videos, photos, or newsletters turnkey – ready to publish on Instagram, TikTok, your online shop, or ongoing campaigns.",
+
+      "faq.eyebrow": "FAQ",
+      "faq.heading": "Frequently asked questions",
+      "faq.q1": "What types of businesses do you work with?",
+      "faq.a1":
+        "I work with small and medium-sized businesses across a wide range of industries – from trades, manufacturers, and B2B service providers to e-commerce and fashion brands. Past and ongoing projects include Duschking, Cosy Roots, and STIHL Timbersports.",
+      "faq.q2": "How much time do I need to invest as a business owner?",
+      "faq.a2":
+        "As little as possible: after a brief kickoff and your quick sign-off on the storyboard, I handle concept, coordination, editing, and delivery – working like an external creative department that saves you time day to day.",
+      "faq.q3": "Do you only work in Essen and NRW or nationwide?",
+      "faq.a3":
+        "My studio is in Essen in the Ruhr region. On-site shoots take place primarily in Essen, the Ruhr area, and across North Rhine-Westphalia, while concepting, video editing, content strategy, and newsletter marketing run seamlessly remote across Germany, Austria, and Switzerland.",
+      "faq.q4": "Do I already need my own photo or video footage?",
+      "faq.a4":
+        "No. We can start completely from scratch – from idea and storyboard to shoot – or modernize your existing company footage and enhance it with AI-assisted visualizations.",
+      "faq.q5": "What is the best way to get started?",
+      "faq.a5":
+        "Just send a short note using the contact form below or via email. I'll reply within 24 hours so we can schedule a free, no-obligation 20-minute discovery call.",
 
       "contact.eyebrow": "START A PROJECT",
       "contact.heading": "Let's make your business stand out",

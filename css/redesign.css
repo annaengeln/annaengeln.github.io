@@ -1073,12 +1073,18 @@ a {
   gap: clamp(2rem, 5vw, 4.5rem);
 }
 
+.duschking-intro > * {
+  min-width: 0;
+}
+
 .duschking-intro__sticky {
   position: sticky;
   top: 6.5rem;
 }
 
 .cinema-frame {
+  width: 100%;
+  max-width: 100%;
   border-radius: 22px;
   background: var(--charcoal);
   border: 1px solid rgba(255, 255, 255, 0.16);
@@ -1784,6 +1790,137 @@ a {
 .form-result.is-success { color: #16803C; }
 .form-result.is-error { color: #C92A2A; }
 
+/* ---------- SCENE 7.5: 3-STEP PROCESS & FAQ ---------- */
+.process-faq-stage {
+  position: relative;
+  background: var(--white);
+  padding: clamp(5rem, 9vw, 8.5rem) 0;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.process-card {
+  min-width: 0;
+  padding: 1.85rem;
+  border-radius: var(--radius-md);
+  background: var(--cream);
+  border: 1.5px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  transition: transform 0.28s var(--ease-out), box-shadow 0.28s var(--ease-out);
+}
+
+.process-card:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 8px 10px 0 var(--orange);
+}
+
+.process-card__num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--white);
+  background: var(--orange);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 1rem;
+}
+
+.process-card__title {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.32rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.process-card__body {
+  margin: 0;
+  color: #2B2A28;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.faq-block {
+  margin-top: clamp(4.5rem, 8vw, 7rem);
+}
+
+.faq-accordion {
+  border-top: 1.5px solid var(--ink);
+}
+
+.faq-item {
+  border-bottom: 1.5px solid var(--ink);
+  transition: background-color 0.25s ease;
+}
+
+.faq-item.is-open {
+  background: var(--cream);
+}
+
+.faq-item__trigger {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 1.4rem 0.75rem;
+  display: grid;
+  grid-template-columns: 1fr 2.2rem;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-item__question {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.08rem, 2.1vw, 1.45rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.faq-item__icon {
+  font-size: 1.75rem;
+  line-height: 1;
+  text-align: center;
+  transition: transform 0.3s var(--ease-out), color 0.25s ease;
+}
+
+.faq-item.is-open .faq-item__icon {
+  transform: rotate(45deg);
+  color: var(--orange);
+}
+
+.faq-item__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s var(--ease-out);
+}
+
+.faq-item.is-open .faq-item__panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-item__body {
+  overflow: hidden;
+}
+
+.faq-item__body p {
+  margin: 0;
+  padding: 0 1rem 1.5rem 0.75rem;
+  max-width: 72ch;
+  font-size: 1.02rem;
+  color: #2B2A28;
+  line-height: 1.65;
+}
+
 /* Footer */
 .site-footer {
   background: var(--ink);
@@ -1950,6 +2087,7 @@ a {
   .newsletter-stage,
   .stihl-grid,
   .about-grid,
+  .process-grid,
   .contact-grid {
     grid-template-columns: 1fr;
   }

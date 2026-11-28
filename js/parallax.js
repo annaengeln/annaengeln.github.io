@@ -50,17 +50,24 @@
     });
   }
 
-  /* ---------- Services Smooth Accordion ---------- */
+  /* ---------- Smooth Accordions (Services & FAQ) ---------- */
   function initAccordion() {
-    const items = document.querySelectorAll("#servicesAccordion .service-item");
+    bindAccordion("#servicesAccordion", ".service-item", ".service-item__trigger");
+    bindAccordion("#faqAccordion", ".faq-item", ".faq-item__trigger");
+  }
+
+  function bindAccordion(containerSel, itemSel, triggerSel) {
+    const container = document.querySelector(containerSel);
+    if (!container) return;
+    const items = container.querySelectorAll(itemSel);
     items.forEach((item) => {
-      const btn = item.querySelector(".service-item__trigger");
+      const btn = item.querySelector(triggerSel);
       if (!btn) return;
       btn.addEventListener("click", () => {
         const isOpen = item.classList.contains("is-open");
         items.forEach((other) => {
           other.classList.remove("is-open");
-          const otherBtn = other.querySelector(".service-item__trigger");
+          const otherBtn = other.querySelector(triggerSel);
           if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
         });
         if (!isOpen) {
@@ -80,13 +87,17 @@
           entries.forEach((entry) => {
             const video = entry.target;
             if (entry.isIntersecting) {
+              if (video.preload === "none" && !video.dataset.loaded) {
+                video.dataset.loaded = "1";
+                video.load();
+              }
               video.play().catch(() => {});
             } else {
               video.pause();
             }
           });
         },
-        { rootMargin: "160px 0px" }
+        { rootMargin: "220px 0px" }
       );
       videos.forEach((v) => io.observe(v));
     }
