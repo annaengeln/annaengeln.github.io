@@ -947,9 +947,10 @@ a {
   margin: 0 0 1.25rem;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.6rem, 6.4vw, 5.2rem);
-  line-height: 0.96;
+  font-size: clamp(1.85rem, 3.5vw, 3.1rem);
+  line-height: 0.98;
   letter-spacing: -0.04em;
+  max-width: 100%;
 }
 
 .case-title--light { color: var(--white); }
@@ -1080,6 +1081,7 @@ a {
 .duschking-intro__sticky {
   position: sticky;
   top: 6.5rem;
+  z-index: 2;
 }
 
 .cinema-frame {
@@ -2190,6 +2192,10 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+
+  .case-title {
+    font-size: clamp(1.75rem, 7.6vw, 2.7rem);
   }
 
   .stihl-kinetic-title {
