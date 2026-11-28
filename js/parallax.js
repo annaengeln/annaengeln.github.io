@@ -71,7 +71,7 @@
     });
   }
 
-  /* ---------- Smart Video Autoplay + Mute/Unmute Toggle ---------- */
+  /* ---------- Smart Video Autoplay ---------- */
   function initSmartVideos() {
     const videos = document.querySelectorAll("video.smart-video");
     if ("IntersectionObserver" in window) {
@@ -90,19 +90,6 @@
       );
       videos.forEach((v) => io.observe(v));
     }
-
-    document.querySelectorAll(".video-sound-btn").forEach((btn) => {
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const container = btn.parentElement;
-        const video = container ? container.querySelector("video") : null;
-        if (!video) return;
-        video.muted = !video.muted;
-        if (!video.muted) video.play().catch(() => {});
-        const icon = btn.querySelector(".video-sound-btn__icon");
-        if (icon) icon.textContent = video.muted ? "🔇" : "🔊";
-      });
-    });
   }
 
   /* ---------- Interactive Gallery Lightbox ---------- */
