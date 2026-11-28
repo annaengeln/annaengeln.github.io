@@ -13,7 +13,7 @@
       "nav.work": "Projekte",
       "nav.about": "Über mich",
       "nav.contact": "Erstgespräch",
-      "hero.eyebrow": "Creative Direction & Content für KMU",
+      "hero.eyebrow": "Creative Direction & Content für Unternehmen",
       "hero.stickerViews": "500K+ VIEWS",
       "hero.stickerAi": "AI STORYBOARDS",
       "hero.stickerLocation": "ESSEN / REMOTE",
