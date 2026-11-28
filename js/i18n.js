@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bilingual DE / EN Dictionary & Language Switcher
-   Matches Anna Engeln's real copy from annaengeln.com & annaengeln.com/en/
+   KMU-focused positioning, consistent "Du" tone in DE, first-person bio
    ========================================================================== */
 
 (function () {
@@ -8,99 +8,100 @@
     de: {
       metaTitle: "Anna Engeln | Content Creation | Social Media Management",
       metaDesc:
-        "Verbessern Sie Ihre Content-Strategie – Lassen Sie sich beraten, wie Sie überzeugende Inhalte für Ihre Endkunden erstellen können und die Conversion-Rate steigern.",
+        "Social-Media-Content & Videos für kleine und mittelständische Unternehmen – vom Konzept bis zum fertigen Reel. Mehr Sichtbarkeit, Vertrauen und Umsatz ohne eigene Kreativabteilung.",
       "nav.services": "Services",
       "nav.work": "Projekte",
-      "nav.about": "Über Anna",
-      "nav.contact": "Kontakt",
-      "hero.eyebrow": "Creative Director & Content Strategy",
+      "nav.about": "Über mich",
+      "nav.contact": "Erstgespräch",
+      "hero.eyebrow": "Creative Direction & Content für KMU",
       "hero.stickerViews": "500K+ VIEWS",
       "hero.stickerAi": "AI STORYBOARDS",
       "hero.stickerLocation": "ESSEN / REMOTE",
-      "hero.line1": "DESIGNE",
-      "hero.line2": "Deinen",
-      "hero.line3": "CONTENT",
+      "hero.line1": "CONTENT",
+      "hero.line2": "der",
+      "hero.line3": "VERKAUFT",
       "hero.lead":
-        "Ich entwickle für dich kreative Content-Strategien, die Marken zum Strahlen bringen, Kunden begeistern und den Umsatz nachhaltig steigern.",
-      "hero.cta": "Arbeite mit mir",
-      "hero.secondaryCta": "Case Studies",
-      "hero.scrollHint": "Scroll to explore",
+        "Ich entwickle und produziere Video- und Social-Media-Content für kleine und mittelständische Unternehmen – planbar von der Idee bis zum fertigen Reel. Für mehr Sichtbarkeit, echtes Vertrauen und messbar mehr Anfragen und Umsatz.",
+      "hero.cta": "Erstgespräch vereinbaren",
+      "hero.secondaryCta": "Referenzen ansehen",
+      "hero.scrollHint": "Weiter scrollen",
 
-      "services.eyebrow": "01 / STUDIO DECK",
-      "services.heading": "Was ich für dich kreiere",
+      "services.eyebrow": "01 / LEISTUNGEN",
+      "services.heading": "Wie ich dein Unternehmen sichtbar mache",
       "services.s1.title": "VIDEO PRODUKTION",
       "services.s1.body":
-        "Ich entwickle und realisiere maßgeschneiderte Video-Werbekonzepte für Social Media – speziell für <strong>Instagram</strong> Reels und <strong>TikTok</strong>. Ziel ist es, deine Marke kreativ in Szene zu setzen, Aufmerksamkeit zu erzeugen und deine Produkte oder Services erfolgreich zu verkaufen. Profitiere von starken Ideen, trendgerechtem Storytelling und Content, der deine Zielgruppe wirklich anspricht.",
+        "Ich entwickle und produziere maßgeschneiderte Kurzvideos und Video-Ads für <strong>Instagram</strong> Reels und <strong>TikTok</strong> – ohne dass du dafür eine eigene Kreativabteilung brauchst. Von der ersten Idee bis zum fertigen Schnitt entsteht Content, der sofort Aufmerksamkeit weckt, dein Angebot verständlich macht und neue Kund:innen überzeugt.",
       "services.s2.title": "FOTO PRODUKTION",
       "services.s2.body":
-        "Attraktive Produkt- und Stimmungsfotos für deinen Webshop und deine Social Media Kanäle.",
+        "Hochwertige Produkt-, Marken- und Stimmungsfotos für deinen Webshop, deine Website und deine Social-Media-Kanäle. Damit dein Unternehmen online genauso professionell wirkt wie deine Produkte und Leistungen es sind.",
       "services.s3.title": "CONTENT STRATEGY",
       "services.s3.body":
-        "Strategieberatung für Foto- und Videocontent auf digitalen Kanälen wie Onlineshop, Newsletter und Social Media.",
+        "Klare Content-Strategie statt planlosem Posten: Ich entwickle ein praxisnahes Konzept für Foto- und Videocontent auf Onlineshop, Newsletter und Social Media – abgestimmt auf deine Zielgruppe, Ressourcen und Unternehmensziele.",
       "services.s4.title": "SOCIAL MEDIA MANAGEMENT",
       "services.s4.body":
-        "Konzeption einer durchdachten Social Media Strategie auf <strong>Instagram</strong>, <strong>TikTok</strong>, <strong>Facebook</strong>, <strong>Pinterest</strong>, <strong>YouTube</strong> und anderen Foto- und Videokanälen.",
+        "Durchdachte Planung und strategische Betreuung deiner Social-Media-Kanäle auf <strong>Instagram</strong>, <strong>TikTok</strong>, <strong>Facebook</strong>, <strong>Pinterest</strong> und <strong>YouTube</strong> – für einen konstanten, professionellen Auftritt, der dir im Arbeitsalltag den Rücken freihält.",
       "services.s5.title": "NEWSLETTER MARKETING",
       "services.s5.body":
-        "Kontinuierliche Erstellung und Management von kreativen Marketing-Kampagnen für Newsletter. Profitiere von meiner spezifischen <strong>Klaviyo</strong>-Erfahrung.",
+        "Kontinuierliche Konzeption, Gestaltung und Steuerung umsatzstarker Newsletter-Kampagnen – mit spezialisierter <strong>Klaviyo</strong>-Erfahrung. So bleiben Bestandskund:innen aktiv und kaufen planbar wieder.",
       "services.s6.title": "INFLUENCER MARKETING",
       "services.s6.body":
-        "Strategische Beratung für die Auswahl und Durchführung einer Kooperation mit Influencern zur Steigerung der Sichtbarkeit.",
+        "Strategische Beratung bei der Auswahl passender Creator und der Umsetzung wirkungsvoller Kooperationen – damit deine Marke genau die Menschen erreicht, die wirklich zu deinem Angebot passen.",
 
       "duschking.eyebrow": "Case Study #1",
       "duschking.p1":
-        "Für Duschking entwickle ich kreative Konzepte für Social-Media-Werbevideos, Interviews und Partner-Stories. Von der ersten Idee über Storytelling und visuelle Umsetzung bis hin zu Videos, die Kund:innen und Partner:innen nachhaltig erreichen.",
+        "Für den Mittelständler Duschking entwickle ich kreative Konzepte für Social-Media-Werbevideos, Interviews und Partner-Stories. Planbar von der ersten Idee über Storytelling bis zur visuellen Umsetzung entstehen Videos, die Endkund:innen und Fachpartner gleichermaßen überzeugen.",
       "duschking.p2":
-        "Teil meiner Arbeit sind Storyboards für Video- und Social-Media-Ads. Sie bilden die Grundlage für Dreh und Schnitt. Dabei kombiniere ich die Arbeit mit den neuesten KI-Modellen zur Visualisierung von Film-Szenen.",
-      "duschking.sbLabel": "VISUAL DEVELOPMENT",
+        "Damit Dreh und Schnitt effizient laufen und alle Beteiligten früh ein klares Bild haben, erstelle ich detaillierte Storyboards – unterstützt durch modernste KI-Modelle zur realistischen Visualisierung jeder Szene.",
+      "duschking.sbLabel": "KONZEPT & STORYBOARD",
       "duschking.sbTitle": "AI-basierte Storyboards",
       "duschking.sbHint": "Klick zum Vergrößern",
-      "duschking.socialLabel": "VIRAL STORYTELLING",
+      "duschking.socialLabel": "REICHWEITE & STORYTELLING",
       "duschking.socialTitle": "Social Media Content",
       "duschking.viewsUnit": "Aufrufe",
       "duschking.socialBody":
-        "Bei der Produktion von TikTok und Instagram-Videos für Duschking setze ich vor allem auf KI-basiertes visuelles Storytelling. Die Videos auf Social Media haben bis zu <strong>500.000 Aufrufe</strong> und weitreichende Reaktionen erreicht.",
+        "Bei der Produktion von TikTok- und Instagram-Videos für Duschking setze ich gezielt auf visuelles Storytelling mit modernsten KI-Tools. Das Ergebnis: Bis zu <strong>500.000 Aufrufe</strong> pro Video, starke Interaktionen und massive Aufmerksamkeit für ein klassisches Handwerks- und Badsanierungsthema.",
 
       "cosy.eyebrow": "Case Study #2",
       "cosy.p1":
-        "Bei Cosy Roots bin ich für die gesamte Erstellung von kreativem Marketing-Content zuständig. Dazu gehören die Produktion von Videos für Instagram Reels und Stories inkl. der Kooperation mit Influencern. Außerdem bin ich für die kontinuierliche Erstellung von Newslettern verantwortlich und helfe bei der Produktgestaltung im gesamten Prozess von der Entwicklung bis zum Launch.",
-      "cosy.ideaLabel": "CREATIVE PROCESS",
+        "Bei Cosy Roots übernehme ich die gesamte kreative Marketing-Produktion – wie eine externe Kreativabteilung aus einer Hand. Dazu gehören Instagram Reels und Stories, Influencer-Kooperationen, kontinuierliche Newsletter-Kampagnen sowie die gestalterische Begleitung neuer Produkte von der Entwicklung bis zum erfolgreichen Launch.",
+      "cosy.ideaLabel": "VON DER IDEE ZUM VIDEO",
       "cosy.ideaTitle": "Von der Idee bis zum Content",
       "cosy.ideaHint": "4 Storyboard-Frames · Klick für Galerie",
       "cosy.nlTitle": "Newsletter Design",
       "cosy.nlBody":
-        "Die Newsletter für Cosy Roots sind passgenau auf das Markenbild abgestimmt und setzen gezielt aktuelle Kampagnen in den Fokus. Mit meinem Design-Support hat das Unternehmen in den letzten Jahren nicht nur ansprechende und effektive Newsletter versendet, sondern auch den Umsatz nachhaltig gesteigert.",
+        "Die Newsletter für Cosy Roots sind exakt auf das Markenbild abgestimmt und rücken aktuelle Kampagnen gezielt in den Fokus. Durch kontinuierliche Gestaltung und Optimierung versendet das Unternehmen nicht nur hochwertige E-Mails, sondern steigert den Umsatz über diesen Kanal nachhaltig.",
 
       "stihl.eyebrow": "Case Study #3",
       "stihl.body":
-        "Bei Stihl Timbersports habe ich bei der Konzeption und Bearbeitung von Videos zur Generierung von Instagram Reels für STIHL Timbersports unterstützt. Dabei ging es auch um die Koordination und Anpassungen basierend auf spezifischen Kundenanforderungen im Kettensägensport.",
+        "Für STIHL Timbersports habe ich bei der Konzeption und Bearbeitung dynamischer Instagram Reels unterstützt – inklusive enger Abstimmung und präziser Umsetzung markenspezifischer Anforderungen im internationalen Kettensägensport.",
 
       "about.eyebrow": "CREATIVE DIRECTOR",
-      "about.heading": "ÜBER ANNA",
+      "about.heading": "ÜBER MICH",
       "about.body":
-        "Anna Engeln ist Creative Director aus Essen. Sie arbeitet seit mehr als fünf Jahren mit Online-Unternehmen und unterstützt sie mit der Erstellung von kreativem Marken- und Promotion-Content. Anna hat weitreichende Industrieerfahrung von Fashion, über Hersteller bis hin zum Service-Business. Sie managt Kreativprojekte von der Idee bis zum Launch. Dabei versetzt sie sich in die Lage des Kunden für emotional ansprechenden Content.",
+        "Ich bin Anna Engeln, Creative Director aus Essen. Seit mehr als fünf Jahren unterstütze ich kleine und mittelständische Unternehmen dabei, online sichtbar zu werden – mit kreativem Marken- und Performance-Content, der wirklich zu ihnen passt. Durch meine Erfahrung aus ganz unterschiedlichen Branchen – von Fashion über Hersteller und Handwerk bis zu Dienstleistern – denke ich mich schnell in dein Geschäftsmodell und deine Kund:innen hinein und begleite Projekte zuverlässig von der ersten Idee bis zum Launch.",
       "about.fact1Val": "5+ Jahre",
       "about.fact1Lbl": "Erfahrung",
       "about.fact2Lbl": "Studio & Remote",
       "about.fact3Val": "Idee → Launch",
       "about.fact3Lbl": "Full-Service",
-      "about.sticker2": "FASHION • B2B • D2C",
+      "about.sticker2": "MITTELSTAND • E-COMMERCE • B2B",
 
-      "contact.eyebrow": "LET'S COLLABORATE",
-      "contact.heading": "Lass uns Content designen",
-      "contact.subheading": "Fülle das Formular aus, um mich zu kontaktieren!",
+      "contact.eyebrow": "PROJEKT STARTEN",
+      "contact.heading": "Lass uns dein Unternehmen sichtbar machen",
+      "contact.subheading":
+        "Erzähl mir kurz von deinem Unternehmen – ich melde mich innerhalb von 24 Stunden für ein unverbindliches Erstgespräch.",
       "contact.studioLabel": "STUDIO",
       "contact.directLabel": "DIREKT",
-      "contact.formTitle": "Kontaktformular",
+      "contact.formTitle": "Erstgespräch anfragen",
       "contact.nameLabel": "Name",
       "contact.namePh": "Dein Name",
       "contact.emailLabel": "Email Adresse",
       "contact.emailPh": "beispiel@domain.com",
-      "contact.phoneLabel": "Telefonnummer",
+      "contact.phoneLabel": "Telefonnummer (optional)",
       "contact.phonePh": "+49 123 456789",
-      "contact.msgLabel": "Deine Nachricht",
-      "contact.msgPh": "Deine Nachricht ...",
-      "contact.submit": "Abschicken",
+      "contact.msgLabel": "Worum geht es?",
+      "contact.msgPh": "Erzähl mir kurz von deinem Unternehmen und deinen Zielen ...",
+      "contact.submit": "Erstgespräch anfragen",
       "contact.sending": "Bitte warten...",
       "contact.error": "Irgendwas ist falsch gelaufen!",
 
@@ -111,99 +112,100 @@
     en: {
       metaTitle: "Anna Engeln | Content Creation | Social Media Management",
       metaDesc:
-        "Improve your content strategy – get advice on creating compelling content for your customers and increasing your conversion rate.",
+        "Social media content and videos for growing businesses – from concept to finished reel. More visibility, trust, and revenue without an in-house creative team.",
       "nav.services": "Services",
       "nav.work": "Work",
-      "nav.about": "About",
-      "nav.contact": "Contact",
-      "hero.eyebrow": "Creative Director & Content Strategy",
+      "nav.about": "About me",
+      "nav.contact": "Discovery Call",
+      "hero.eyebrow": "Creative Direction & Content for Businesses",
       "hero.stickerViews": "500K+ VIEWS",
       "hero.stickerAi": "AI STORYBOARDS",
       "hero.stickerLocation": "ESSEN / REMOTE",
-      "hero.line1": "DESIGN",
-      "hero.line2": "Your",
-      "hero.line3": "CONTENT",
+      "hero.line1": "CONTENT",
+      "hero.line2": "that",
+      "hero.line3": "SELLS",
       "hero.lead":
-        "I develop creative content strategies for you that make brands shine, captivate customers, and sustainably increase revenue.",
-      "hero.cta": "Work with me",
-      "hero.secondaryCta": "Case Studies",
+        "I conceptualize and produce video and social media content for growing businesses – reliably from first idea to finished reel. Built for visibility, lasting trust, and measurable inquiries and sales.",
+      "hero.cta": "Book a discovery call",
+      "hero.secondaryCta": "View case studies",
       "hero.scrollHint": "Scroll to explore",
 
-      "services.eyebrow": "01 / STUDIO DECK",
-      "services.heading": "What I create for you",
+      "services.eyebrow": "01 / SERVICES",
+      "services.heading": "How I help your business stand out",
       "services.s1.title": "VIDEO PRODUCTION",
       "services.s1.body":
-        "I develop and produce tailor-made video advertising concepts for social media – specifically for <strong>Instagram</strong> Reels and <strong>TikTok</strong>. The goal is to creatively showcase your brand, capture attention, and successfully sell your products or services. Benefit from strong ideas, trend-driven storytelling, and content that truly resonates with your target audience.",
+        "I develop and produce tailor-made short-form videos and video ads for <strong>Instagram</strong> Reels and <strong>TikTok</strong> – without requiring an in-house creative team. From first concept to final cut, you get content that grabs attention, clarifies your offer, and wins new customers.",
       "services.s2.title": "PHOTO PRODUCTION",
       "services.s2.body":
-        "Attractive product and mood photos for your webshop and social media channels.",
+        "High-quality product, brand, and mood photography for your webshop, website, and social media channels – ensuring your business looks just as professional online as the products and services you deliver.",
       "services.s3.title": "CONTENT STRATEGY",
       "services.s3.body":
-        "Strategy consulting for photo and video content on digital channels such as online shop, newsletter, and social media.",
+        "Clear content strategy instead of random posting: I create an actionable roadmap for photo and video content across your online shop, newsletter, and social media – tailored to your audience, resources, and business goals.",
       "services.s4.title": "SOCIAL MEDIA MANAGEMENT",
       "services.s4.body":
-        "Conceptualization of a thoughtful social media strategy on <strong>Instagram</strong>, <strong>TikTok</strong>, <strong>Facebook</strong>, <strong>Pinterest</strong>, <strong>YouTube</strong>, and other photo and video channels.",
+        "Thoughtful planning and strategic management of your social media channels across <strong>Instagram</strong>, <strong>TikTok</strong>, <strong>Facebook</strong>, <strong>Pinterest</strong>, and <strong>YouTube</strong> – delivering a consistent, professional presence that frees up your day-to-day schedule.",
       "services.s5.title": "NEWSLETTER MARKETING",
       "services.s5.body":
-        "Continuous creation and management of creative marketing campaigns for newsletters. Benefit from my specific <strong>Klaviyo</strong> experience.",
+        "Ongoing concept, design, and management of revenue-driving newsletter campaigns – backed by hands-on <strong>Klaviyo</strong> expertise to keep existing customers engaged and buying again.",
       "services.s6.title": "INFLUENCER MARKETING",
       "services.s6.body":
-        "Strategic consulting for the selection and execution of collaborations with influencers to increase visibility.",
+        "Strategic guidance on selecting the right creators and running effective collaborations – helping your brand reach the exact audience that fits your offer.",
 
       "duschking.eyebrow": "Case Study #1",
       "duschking.p1":
-        "For Duschking, I develop creative concepts for social media advertising videos, interviews, and partner stories. From the first idea through storytelling and visual implementation to videos that sustainably reach customers and partners.",
+        "For the mid-sized company Duschking, I develop creative concepts for social media ad videos, interviews, and partner stories. Reliably executed from initial idea and storytelling to final visuals, these videos win over both end customers and trade partners.",
       "duschking.p2":
-        "Part of my work includes storyboards for video and social media ads. They form the foundation for filming and editing. In doing so, I combine work with the latest AI models for visualizing film scenes.",
-      "duschking.sbLabel": "VISUAL DEVELOPMENT",
+        "To keep shoots and edits efficient and give every stakeholder early clarity, I create detailed storyboards – powered by the latest AI models to realistically visualize every scene in advance.",
+      "duschking.sbLabel": "CONCEPT & STORYBOARD",
       "duschking.sbTitle": "AI-Based Storyboards",
       "duschking.sbHint": "Click to zoom",
-      "duschking.socialLabel": "VIRAL STORYTELLING",
+      "duschking.socialLabel": "REACH & STORYTELLING",
       "duschking.socialTitle": "Social Media Content",
       "duschking.viewsUnit": "Views",
       "duschking.socialBody":
-        "In the production of TikTok and Instagram videos for Duschking, I focus primarily on AI-based visual storytelling. The videos on social media have reached up to <strong>500,000 views</strong> and generated extensive reactions.",
+        "For Duschking's TikTok and Instagram videos, I combine strong visual storytelling with modern AI tools. The result: up to <strong>500,000 views</strong> per video, high engagement, and standout visibility for a traditional renovation business.",
 
       "cosy.eyebrow": "Case Study #2",
       "cosy.p1":
-        "At Cosy Roots, I am responsible for the entire creation of creative marketing content. This includes the production of videos for Instagram Reels and Stories, including collaborations with influencers. I am also responsible for the continuous creation of newsletters and help with product design throughout the entire process from development to launch.",
-      "cosy.ideaLabel": "CREATIVE PROCESS",
+        "At Cosy Roots, I handle the entire creative marketing production – acting as an external creative department from a single source. This includes Instagram Reels and Stories, influencer collaborations, ongoing newsletter campaigns, and product design support from concept to launch.",
+      "cosy.ideaLabel": "FROM IDEA TO VIDEO",
       "cosy.ideaTitle": "From Idea to Content",
       "cosy.ideaHint": "4 Storyboard Frames · Click for Gallery",
       "cosy.nlTitle": "Newsletter Design",
       "cosy.nlBody":
-        "The newsletters for Cosy Roots are precisely tailored to the brand image and strategically focus on current campaigns. With my design support, the company has not only sent appealing and effective newsletters over the past years but has also sustainably increased revenue.",
+        "Cosy Roots' newsletters are precisely aligned with the brand identity and spotlight current campaigns strategically. Through continuous design and optimization, the company sends high-converting emails that sustainably grow revenue.",
 
       "stihl.eyebrow": "Case Study #3",
       "stihl.body":
-        "At Stihl Timbersports, I supported the conceptualization and editing of videos for generating Instagram Reels for STIHL Timbersports. This also involved coordination and adjustments based on specific customer requirements in chainsaw sports.",
+        "For STIHL Timbersports, I supported the conceptualization and editing of high-energy Instagram Reels – including close coordination and precise execution of brand-specific requirements in international chainsaw sports.",
 
       "about.eyebrow": "CREATIVE DIRECTOR",
-      "about.heading": "ABOUT ANNA",
+      "about.heading": "ABOUT ME",
       "about.body":
-        "Anna Engeln is a Creative Director from Essen / Germany. She has been working with online companies for more than five years, supporting them with the creation of creative brand and promotional content. Anna has extensive industry experience from fashion to manufacturers to service businesses. She manages creative projects from idea to launch. In doing so, she puts herself in the customer's position for emotionally appealing content.",
+        "I'm Anna Engeln, a Creative Director based in Essen, Germany. For more than five years, I've been helping small and medium-sized businesses stand out online with creative brand and promotional content that truly fits them. With cross-industry experience ranging from fashion and manufacturing to service businesses, I quickly step into your customers' shoes and guide projects reliably from first idea to launch.",
       "about.fact1Val": "5+ Years",
       "about.fact1Lbl": "Experience",
       "about.fact2Lbl": "Studio & Remote",
       "about.fact3Val": "Idea → Launch",
       "about.fact3Lbl": "Full-Service",
-      "about.sticker2": "FASHION • B2B • D2C",
+      "about.sticker2": "SME • E-COMMERCE • B2B",
 
-      "contact.eyebrow": "LET'S COLLABORATE",
-      "contact.heading": "Let's design your content",
-      "contact.subheading": "Fill out the form to contact me!",
+      "contact.eyebrow": "START A PROJECT",
+      "contact.heading": "Let's make your business stand out",
+      "contact.subheading":
+        "Tell me briefly about your business – I'll get back to you within 24 hours to arrange a no-obligation discovery call.",
       "contact.studioLabel": "STUDIO",
       "contact.directLabel": "DIRECT",
-      "contact.formTitle": "Contact Form",
+      "contact.formTitle": "Request a discovery call",
       "contact.nameLabel": "Name",
       "contact.namePh": "Your Name",
       "contact.emailLabel": "Email Address",
       "contact.emailPh": "example@domain.com",
-      "contact.phoneLabel": "Phone Number",
+      "contact.phoneLabel": "Phone Number (optional)",
       "contact.phonePh": "+49 123 456789",
-      "contact.msgLabel": "Your Message",
-      "contact.msgPh": "Your Message ...",
-      "contact.submit": "Send",
+      "contact.msgLabel": "How can I help?",
+      "contact.msgPh": "Tell me briefly about your business and goals ...",
+      "contact.submit": "Request discovery call",
       "contact.sending": "Please wait...",
       "contact.error": "Something went wrong!",
 
