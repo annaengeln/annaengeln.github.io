@@ -1547,13 +1547,13 @@ a {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  min-height: 460px;
+  min-height: 400px;
 }
 
 .about-portrait__halo {
   position: absolute;
   bottom: 10%;
-  width: clamp(340px, 38vw, 500px);
+  width: clamp(290px, 31vw, 410px);
   aspect-ratio: 1;
   border-radius: 50%;
   background: radial-gradient(circle, var(--orange) 0%, var(--amber) 54%, rgba(255, 72, 19, 0.22) 68%, transparent 76%);
@@ -1563,7 +1563,7 @@ a {
 .about-portrait__ring {
   position: absolute;
   bottom: 8%;
-  width: clamp(320px, 39vw, 480px);
+  width: clamp(300px, 33vw, 430px);
   aspect-ratio: 1;
   border-radius: 50%;
   border: 1.5px dashed rgba(255, 255, 255, 0.25);
@@ -1587,7 +1587,7 @@ a {
 .about-portrait__cutout {
   position: relative;
   z-index: 3;
-  width: min(100%, 420px);
+  width: min(100%, 340px);
 }
 
 .about-portrait__cutout img {
