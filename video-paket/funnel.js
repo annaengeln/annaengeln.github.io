@@ -336,6 +336,86 @@
       if (link) link.href = calDirect.toString();
     });
 
+    // Support ?booked=1&start=<ISO> preview mode without creating a real booking
+    let bookingHandled = false;
+    function showBookingConfirmation(payload) {
+      if (bookingHandled) return;
+      bookingHandled = true;
+
+      const calEl = document.getElementById("calInline");
+      const fallbackEl = document.getElementById("calendarFallback");
+      const confirmedEl = document.getElementById("bookingConfirmed");
+      const badgeEl = document.getElementById("thanksBadge");
+      const subEl = document.getElementById("thanksSub");
+      const barLeft = document.getElementById("calendarBarLeft");
+      const barRight = document.getElementById("calendarBarRight");
+      const slotBox = document.getElementById("confirmedSlotBox");
+      const dateTimeEl = document.getElementById("confirmedDateTime");
+      const videoWrap = document.getElementById("confirmedVideoWrap");
+      const videoLink = document.getElementById("confirmedVideoLink");
+      const calCard = document.getElementById("calendarCard");
+
+      if (calEl) calEl.hidden = true;
+      if (fallbackEl) fallbackEl.hidden = true;
+      if (badgeEl) badgeEl.textContent = "✓ Termin bestätigt";
+      if (titleEl) {
+        titleEl.textContent = firstName
+          ? `Perfekt, ${firstName} – dein Termin steht!`
+          : "Perfekt – dein Termin steht!";
+      }
+      if (subEl) {
+        subEl.textContent =
+          "Alle Details zu unserem 15-Minuten-Erstgespräch findest du in wenigen Sekunden in deinem E-Mail-Postfach.";
+      }
+      if (barLeft) barLeft.textContent = "✓ Erstgespräch gebucht · Anna Engeln";
+      if (barRight) barRight.textContent = "Bis bald im Call!";
+
+      const startIso = payload && (payload.startTime || payload.date || "");
+      if (startIso && slotBox && dateTimeEl) {
+        const dt = new Date(startIso);
+        if (!Number.isNaN(dt.getTime())) {
+          const formattedDate = dt.toLocaleDateString("de-DE", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric",
+            timeZone: "Europe/Berlin"
+          });
+          const formattedTime = dt.toLocaleTimeString("de-DE", {
+            hour: "2-digit",
+            minute: "2-digit",
+            timeZone: "Europe/Berlin"
+          });
+          dateTimeEl.textContent = `${formattedDate} · ${formattedTime} Uhr`;
+          slotBox.hidden = false;
+        }
+      }
+
+      const videoUrl = payload && payload.videoCallUrl ? String(payload.videoCallUrl).trim() : "";
+      if (videoUrl && videoWrap && videoLink && /^https?:\/\//i.test(videoUrl)) {
+        videoLink.href = videoUrl;
+        videoWrap.hidden = false;
+      }
+
+      if (confirmedEl) confirmedEl.hidden = false;
+      if (calCard) calCard.scrollIntoView({ behavior: "smooth", block: "start" });
+
+      // Optional Meta Pixel Schedule event
+      if (typeof window.fbq === "function") {
+        try {
+          window.fbq("track", "Schedule");
+        } catch (_) {}
+      }
+    }
+
+    if (params.get("booked") === "1") {
+      showBookingConfirmation({
+        startTime: params.get("start") || "",
+        videoCallUrl: params.get("video") || ""
+      });
+      return;
+    }
+
     // Initialize Cal.com inline embed with prefilled values
     if (calContainer && typeof window.Cal === "function") {
       const inlineConfig = {
@@ -359,6 +439,19 @@
         },
         hideEventTypeDetails: false,
         layout: "month_view"
+      });
+
+      const handleCalEvent = (e) => {
+        const detail = e && e.detail ? e.detail : {};
+        showBookingConfirmation(detail.data || {});
+      };
+      window.Cal.ns["15min"]("on", {
+        action: "bookingSuccessfulV2",
+        callback: handleCalEvent
+      });
+      window.Cal.ns["15min"]("on", {
+        action: "bookingSuccessful",
+        callback: handleCalEvent
       });
     }
   }

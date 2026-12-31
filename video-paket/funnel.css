@@ -1056,6 +1056,101 @@ a {
   overflow: auto;
 }
 
+.cal-embed-wrap[hidden],
+.calendar-fallback[hidden],
+.booking-confirmed[hidden],
+.booking-confirmed__slot[hidden],
+.booking-confirmed__video[hidden] {
+  display: none !important;
+}
+
+/* ---------- Branded Post-Booking Confirmation Card ---------- */
+.booking-confirmed {
+  padding: clamp(2.25rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  background: var(--white);
+  animation: stepIn 0.35s var(--ease-out);
+}
+
+.booking-confirmed__avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2.5px solid var(--ink);
+  background: radial-gradient(circle at 35% 35%, #FFAD42, var(--orange));
+  box-shadow: 0 12px 26px rgba(255, 72, 19, 0.25);
+}
+
+.booking-confirmed__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.booking-confirmed__title {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.45rem, 3.2vw, 2.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.booking-confirmed__slot {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.9rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--peach);
+  border: 1.5px solid rgba(255, 72, 19, 0.38);
+  margin: 0.25rem 0;
+}
+
+.booking-confirmed__slot-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-dark);
+}
+
+.booking-confirmed__slot strong {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.2vw, 1.25rem);
+  color: var(--ink);
+}
+
+.booking-confirmed__video a {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--orange-dark);
+  text-decoration: underline;
+}
+
+.booking-confirmed__text {
+  margin: 0;
+  max-width: 52ch;
+  color: #2B2A28;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.booking-confirmed__actions {
+  margin-top: 0.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
 .calendar-fallback {
   margin-top: 1.5rem;
   text-align: center;

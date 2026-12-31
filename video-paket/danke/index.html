@@ -54,23 +54,50 @@
   <main class="thanks-section">
     <div class="container">
       <div class="thanks-head">
-        <span class="success-badge">✓ Anfrage erhalten</span>
+        <span class="success-badge" id="thanksBadge">✓ Anfrage erhalten</span>
         <h1 class="thanks-title" id="thanksTitle">Super – sichere dir jetzt direkt deinen Wunschtermin!</h1>
-        <p class="thanks-sub">
+        <p class="thanks-sub" id="thanksSub">
           Wähle dir hier direkt einen passenden 15-Minuten-Slot aus – deine Angaben sind bereits vorausgefüllt. Falls du gerade unterwegs bist: Kein Problem, ich habe deine Anfrage erhalten und melde mich innerhalb von 24 Stunden bei dir.
         </p>
         <div class="summary-pills" id="thanksSummary"></div>
       </div>
 
-      <div class="calendar-card">
+      <div class="calendar-card" id="calendarCard">
         <div class="calendar-card__bar">
-          <span>📅 15-Min-Erstgespräch · Anna Engeln</span>
-          <span>Deine Angaben sind bereits vorausgefüllt</span>
+          <span id="calendarBarLeft">📅 15-Min-Erstgespräch · Anna Engeln</span>
+          <span id="calendarBarRight">Deine Angaben sind bereits vorausgefüllt</span>
         </div>
         <div class="cal-embed-wrap" id="calInline"></div>
+
+        <!-- Branded Post-Booking Confirmation (replaces Cal.com signup prompt) -->
+        <div class="booking-confirmed" id="bookingConfirmed" hidden>
+          <div class="booking-confirmed__avatar">
+            <img src="../../static/ich.png" alt="Anna Engeln" />
+          </div>
+          <span class="success-badge">✓ Termin bestätigt</span>
+          <h2 class="booking-confirmed__title" id="confirmedHeading">Dein Erstgespräch mit Anna steht!</h2>
+
+          <div class="booking-confirmed__slot" id="confirmedSlotBox" hidden>
+            <span class="booking-confirmed__slot-label">Dein Termin</span>
+            <strong id="confirmedDateTime"></strong>
+          </div>
+
+          <div class="booking-confirmed__video" id="confirmedVideoWrap" hidden>
+            <a id="confirmedVideoLink" href="#" target="_blank" rel="noopener noreferrer">Gesprächs-Link öffnen ↗</a>
+          </div>
+
+          <p class="booking-confirmed__text">
+            Die Kalendereinladung (inkl. Link zum Gespräch sowie Option zum Verschieben oder Absagen) ist bereits auf dem Weg in dein E-Mail-Postfach. Ich freue mich auf unser Gespräch!
+          </p>
+
+          <div class="booking-confirmed__actions">
+            <a href="../../#work" class="btn-primary">Referenzen ansehen →</a>
+            <a href="../../" class="btn-secondary">Zur Startseite</a>
+          </div>
+        </div>
       </div>
 
-      <div class="calendar-fallback">
+      <div class="calendar-fallback" id="calendarFallback">
         <p>Wird der Kalender auf deinem Gerät nicht richtig angezeigt?</p>
         <a id="calFallbackLink" href="https://cal.com/anna-engeln-i4zn3v/15min" target="_blank" rel="noopener noreferrer" class="btn-secondary">
           Kalender im neuen Tab öffnen ↗
