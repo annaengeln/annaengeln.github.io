@@ -1552,18 +1552,18 @@ a {
 
 .about-portrait__halo {
   position: absolute;
-  bottom: 10%;
-  width: clamp(290px, 31vw, 410px);
+  bottom: 4%;
+  width: clamp(380px, 44vw, 580px);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, var(--orange) 0%, var(--amber) 54%, rgba(255, 72, 19, 0.22) 68%, transparent 76%);
+  background: radial-gradient(circle, var(--orange) 0%, var(--amber) 58%, rgba(255, 72, 19, 0.35) 70%, transparent 78%);
   z-index: 1;
 }
 
 .about-portrait__ring {
   position: absolute;
   bottom: 8%;
-  width: clamp(300px, 33vw, 430px);
+  width: clamp(390px, 45vw, 590px);
   aspect-ratio: 1;
   border-radius: 50%;
   border: 1.5px dashed rgba(255, 255, 255, 0.25);
