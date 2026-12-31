@@ -183,7 +183,11 @@
               sessionStorage.setItem(
                 STORAGE_LEAD,
                 JSON.stringify({
+                  name: fullName,
                   firstName,
+                  email: String(payload.email || "").trim(),
+                  company: String(payload.company || "").trim(),
+                  phone: String(payload.phone || "").trim(),
                   ziel: answers.ziel,
                   produktion: answers.produktion,
                   zeitrahmen: answers.zeitrahmen,
@@ -272,30 +276,90 @@
 
   function initThankYouGreeting() {
     const titleEl = document.getElementById("thanksTitle");
-    if (!titleEl) return;
+    const calContainer = document.getElementById("calInline");
+    if (!titleEl && !calContainer) return;
 
+    let lead = {};
     try {
       const raw = sessionStorage.getItem(STORAGE_LEAD);
-      if (!raw) return;
-      const lead = JSON.parse(raw);
-      if (lead && lead.firstName) {
-        titleEl.textContent = `Super, ${lead.firstName} – sichere dir jetzt direkt deinen Wunschtermin!`;
-      }
-      const pillsEl = document.getElementById("thanksSummary");
-      if (pillsEl && lead) {
-        const values = [lead.ziel, lead.produktion, lead.zeitrahmen, lead.budget].filter(Boolean);
-        if (values.length) {
-          pillsEl.innerHTML = "";
-          values.forEach((val) => {
-            const pill = document.createElement("span");
-            pill.className = "summary-pill";
-            pill.textContent = `✓ ${val}`;
-            pillsEl.appendChild(pill);
-          });
-          pillsEl.style.justifyContent = "center";
-          pillsEl.style.marginTop = "1rem";
-        }
-      }
-    } catch (_) {}
+      if (raw) lead = JSON.parse(raw) || {};
+    } catch (_) {
+      lead = {};
+    }
+
+    // Allow URL query parameters to supplement/override for direct links or QA
+    const params = new URLSearchParams(window.location.search);
+    const name = String(params.get("name") || lead.name || "").trim();
+    const firstName = String(lead.firstName || name.split(/\s+/)[0] || "").trim();
+    const email = String(params.get("email") || lead.email || "").trim();
+    const company = String(params.get("company") || lead.company || "").trim();
+    const phone = String(params.get("phone") || lead.phone || "").trim();
+    const ziel = String(params.get("ziel") || lead.ziel || "").trim();
+    const produktion = String(params.get("produktion") || lead.produktion || "").trim();
+    const zeitrahmen = String(params.get("zeitrahmen") || lead.zeitrahmen || "").trim();
+    const budget = String(params.get("budget") || lead.budget || "").trim();
+
+    if (titleEl && firstName) {
+      titleEl.textContent = `Super, ${firstName} – sichere dir jetzt direkt deinen Wunschtermin!`;
+    }
+
+    const pillsEl = document.getElementById("thanksSummary");
+    const summaryValues = [ziel, produktion, zeitrahmen, budget].filter(Boolean);
+    if (pillsEl && summaryValues.length) {
+      pillsEl.innerHTML = "";
+      summaryValues.forEach((val) => {
+        const pill = document.createElement("span");
+        pill.className = "summary-pill";
+        pill.textContent = `✓ ${val}`;
+        pillsEl.appendChild(pill);
+      });
+      pillsEl.style.justifyContent = "center";
+      pillsEl.style.marginTop = "1rem";
+    }
+
+    const notesLines = [];
+    if (company) notesLines.push(`Unternehmen: ${company}`);
+    if (phone) notesLines.push(`Telefon: ${phone}`);
+    if (ziel) notesLines.push(`Ziel: ${ziel}`);
+    if (produktion) notesLines.push(`Produktion: ${produktion}`);
+    if (zeitrahmen) notesLines.push(`Zeitrahmen: ${zeitrahmen}`);
+    if (budget) notesLines.push(`Budget: ${budget}`);
+    const notes = String(params.get("notes") || notesLines.join("\n")).trim();
+
+    // Update fallback links with prefilled Cal.com URL
+    const calDirect = new URL("https://cal.com/anna-engeln-i4zn3v/15min");
+    if (name) calDirect.searchParams.set("name", name);
+    if (email) calDirect.searchParams.set("email", email);
+    if (notes) calDirect.searchParams.set("notes", notes);
+    ["calFallbackLink", "calHeaderLink"].forEach((id) => {
+      const link = document.getElementById(id);
+      if (link) link.href = calDirect.toString();
+    });
+
+    // Initialize Cal.com inline embed with prefilled values
+    if (calContainer && typeof window.Cal === "function") {
+      const inlineConfig = {
+        layout: "month_view",
+        theme: "light"
+      };
+      if (name) inlineConfig.name = name;
+      if (email) inlineConfig.email = email;
+      if (notes) inlineConfig.notes = notes;
+
+      window.Cal("init", "15min", { origin: "https://app.cal.com" });
+      window.Cal.ns["15min"]("inline", {
+        elementOrSelector: "#calInline",
+        calLink: "anna-engeln-i4zn3v/15min",
+        config: inlineConfig
+      });
+      window.Cal.ns["15min"]("ui", {
+        theme: "light",
+        cssVarsPerTheme: {
+          light: { "cal-brand": "#FF4813" }
+        },
+        hideEventTypeDetails: false,
+        layout: "month_view"
+      });
+    }
   }
 })();

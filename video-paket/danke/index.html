@@ -29,6 +29,11 @@
     fbq('track', 'Lead');
   </script>
   -->
+
+  <!-- Official Cal.com Embed Loader -->
+  <script type="text/javascript">
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  </script>
 </head>
 <body>
   <header class="funnel-header">
@@ -42,7 +47,7 @@
           <span class="funnel-brand__role">Creative Director · Essen</span>
         </span>
       </a>
-      <a href="https://calendar.app.google/DP5bY2UHfrkY39pX7" target="_blank" rel="noopener noreferrer" class="header-cta">Kalender öffnen ↗</a>
+      <a id="calHeaderLink" href="https://cal.com/anna-engeln-i4zn3v/15min" target="_blank" rel="noopener noreferrer" class="header-cta">Kalender öffnen ↗</a>
     </div>
   </header>
 
@@ -52,28 +57,22 @@
         <span class="success-badge">✓ Anfrage erhalten</span>
         <h1 class="thanks-title" id="thanksTitle">Super – sichere dir jetzt direkt deinen Wunschtermin!</h1>
         <p class="thanks-sub">
-          Wähle dir hier direkt einen passenden 15-Minuten-Slot (Telefon oder Video-Call). Falls du gerade unterwegs bist: Kein Problem, ich habe deine Anfrage bereits erhalten und melde mich innerhalb von 24 Stunden bei dir.
+          Wähle dir hier direkt einen passenden 15-Minuten-Slot aus – deine Angaben sind bereits vorausgefüllt. Falls du gerade unterwegs bist: Kein Problem, ich habe deine Anfrage erhalten und melde mich innerhalb von 24 Stunden bei dir.
         </p>
         <div class="summary-pills" id="thanksSummary"></div>
       </div>
 
       <div class="calendar-card">
         <div class="calendar-card__bar">
-          <span>📅 Kostenloses Erstgespräch · Anna Engeln</span>
-          <span>Google Kalender · Sofortbestätigung</span>
+          <span>📅 15-Min-Erstgespräch · Anna Engeln</span>
+          <span>Deine Angaben sind bereits vorausgefüllt</span>
         </div>
-        <iframe
-          class="calendar-card__frame"
-          src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Ad6MwFpMGMxsqKn6GVHX8SmNHswInISXMw9Gep946MsQr-pMjzw2z4XNL6lnog2AJyWFgKwgA?gv=true"
-          title="Erstgespräch mit Anna Engeln buchen"
-          loading="eager"
-          frameborder="0">
-        </iframe>
+        <div class="cal-embed-wrap" id="calInline"></div>
       </div>
 
       <div class="calendar-fallback">
         <p>Wird der Kalender auf deinem Gerät nicht richtig angezeigt?</p>
-        <a href="https://calendar.app.google/DP5bY2UHfrkY39pX7" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+        <a id="calFallbackLink" href="https://cal.com/anna-engeln-i4zn3v/15min" target="_blank" rel="noopener noreferrer" class="btn-secondary">
           Kalender im neuen Tab öffnen ↗
         </a>
       </div>

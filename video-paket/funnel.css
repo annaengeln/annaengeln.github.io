@@ -1049,6 +1049,13 @@ a {
   background: var(--white);
 }
 
+.cal-embed-wrap {
+  width: 100%;
+  min-height: 540px;
+  background: var(--white);
+  overflow: auto;
+}
+
 .calendar-fallback {
   margin-top: 1.5rem;
   text-align: center;
