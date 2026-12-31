@@ -82,7 +82,7 @@
 
       if (shouldScroll) {
         const rect = card.getBoundingClientRect();
-        if (rect.top < 64 || rect.top > window.innerHeight * 0.5) {
+        if (rect.top < 16 || rect.top > window.innerHeight * 0.5) {
           card.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       }
