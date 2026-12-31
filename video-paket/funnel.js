@@ -213,7 +213,7 @@
           if (statusEl) {
             statusEl.className = "form-status is-error";
             statusEl.textContent =
-              "Verbindungsfehler beim Senden. Bitte prüfe deine Verbindung oder schreib an mail@annaengeln.com.";
+              "Verbindungsfehler beim Senden. Bitte prüfe deine Verbindung oder schreib an info@annaengeln.com.";
           }
         }
 
