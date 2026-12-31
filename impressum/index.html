@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum | Anna Engeln</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#FAF6F0" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../static/favicon-32x32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../video-paket/funnel.css" />
+</head>
+<body>
+  <header class="funnel-header">
+    <div class="funnel-header__inner">
+      <a href="../" class="funnel-brand">
+        <span class="funnel-brand__avatar">
+          <img src="../static/ich.png" alt="Anna Engeln" />
+        </span>
+        <span class="funnel-brand__meta">
+          <span class="funnel-brand__name">Anna Engeln</span>
+          <span class="funnel-brand__role">Creative Director · Essen</span>
+        </span>
+      </a>
+      <a href="../" class="header-cta">← Zur Startseite</a>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container">
+      <article class="legal-card">
+        <span class="eyebrow-pill">Rechtliche Angaben</span>
+        <h1>Impressum</h1>
+
+        <h2>Angaben gemäß § 5 DDG</h2>
+        <p>
+          Anna Engeln<br />
+          Lothringenstr. 48<br />
+          45259 Essen<br />
+          Deutschland
+        </p>
+
+        <h2>Kontakt</h2>
+        <p>
+          Telefon: <a href="tel:+4915159468484">+49 151 5946 8484</a><br />
+          E-Mail: <a href="mailto:anni.engeln@gmail.com">anni.engeln@gmail.com</a>
+        </p>
+
+        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <p>
+          Anna Engeln<br />
+          Lothringenstr. 48<br />
+          45259 Essen
+        </p>
+
+        <h2>EU-Streitschlichtung &amp; Verbraucherstreitbeilegung</h2>
+        <p>
+          Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+
+        <h2>Haftung für Inhalte &amp; Links</h2>
+        <p>
+          Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann ich jedoch keine Gewähr übernehmen. Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich.
+        </p>
+
+        <h2>Urheberrecht</h2>
+        <p>
+          Die durch mich erstellten Inhalte, Fotos, Videos und Werke auf dieser Website unterliegen dem deutschen Urheberrecht. Eine Vervielfältigung, Bearbeitung oder Verbreitung bedarf meiner schriftlichen Zustimmung.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="funnel-footer">
+    <div class="funnel-footer__inner">
+      <span>© <span id="year"></span> Anna Engeln · Essen</span>
+      <div class="funnel-footer__links">
+        <a href="../">Startseite</a>
+        <a href="../video-paket/">Video-Paket</a>
+        <a href="../datenschutz/">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = String(new Date().getFullYear());</script>
+</body>
+</html>

@@ -1965,6 +1965,23 @@ a {
   gap: 0.7rem;
 }
 
+.footer-legal {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted-light);
+}
+
+.footer-legal a {
+  color: var(--muted-light);
+  text-decoration: none;
+}
+
+.footer-legal a:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
 .back-top-btn {
   display: inline-flex;
   padding: 0.45rem 1rem;
